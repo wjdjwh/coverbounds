@@ -1,5 +1,9 @@
 # CoverBounds · 响应式封面裁切核对
 
+[**在线试用 · Live demo →**](https://wjdjwh.github.io/coverbounds/) · [English guide](#english-guide)
+
+页面从 GitHub Pages 加载。选中的图片只在浏览器内处理。使用未发布的素材时，可先下载 HTML，断网后再打开。
+
 **同一张灯塔封面，一张卡片把标题放左边，另一张放右边。两张都能用居中裁切吗？**
 
 示例中各留 150 px，灯塔能完整露出。各留 300 px，两张卡片就得分别定位。用 CoverBounds 在原图上框出主体，预览 2 至 4 种布局，就能找出共用的 `object-position`，或看清哪些要求相互冲突。
